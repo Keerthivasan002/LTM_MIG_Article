@@ -15,3 +15,6 @@ node migrate-sample.js
 ```
 
 `.env` and `node_modules` are not committed. Successful rows are skipped on later runs; see `migration-results.csv` on your machine.
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;"><tbody><tr><td style="background-color: #f3f5f7; width: 30%;"><strong>Alert Name</strong></td><td>{{alert.custom_field.alertname}}</td></tr><tr><td style="background-color: #f3f5f7;"><strong>Description</strong></td><td>{{alert.custom_field.description}}</td></tr><tr><td style="background-color: #f3f5f7;"><strong>Cluster</strong></td><td>{{alert.custom_field.cluster}}</td></tr><tr><td style="background-color: #f3f5f7;"><strong>Prometheus</strong></td><td>{{alert.custom_field.prometheus}}</td></tr><tr><td style="background-color: #f3f5f7;"><strong>Pod</strong></td><td>{{alert.custom_field.pod}}</td></tr></tbody></table>
+
