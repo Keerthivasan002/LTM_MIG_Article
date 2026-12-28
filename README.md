@@ -17,11 +17,10 @@ node migrate-sample.js
 `.env` and `node_modules` are not committed. Successful rows are skipped on later runs; see `migration-results.csv` on your machine.
 
 
-  Currently implementing the Change Request workflow for the Server Automation Request – VM Decommission request type, following the flow provided by Travis.
+  ​Hi Kelly,
   
-​Workflow Scope in Progress:
-​Phase 1 (Initial Decom): Triggers on the specified Run On Date (or immediately if not set) to create a Change Request from the Phase 1 template and open an Initial Decom GitHub issue via FS Workflow Automator.
+​Following up on our previous update regarding the Counselor Name 1 ID and Counselor Name 2 ID fields created in Sandbox (Test Ticket #73461).
   
-​Phase 2 (Finalize Decom): Uses the Phase 1 timing plus the selected Scream Test Period to create a Change Request from the Phase 2 template and open a Finalize Decom GitHub issue.
-  
-​Automation & Fallback Handling: Integrates Conductor to accept and close successful Change Requests, or route manual fallback tasks to the Commercial or Gov teams if automation fails, followed by additional server cleanup Service Request tasks after Phase 2.
+​Please let us know whenever you get a chance to validate the changes. If we don't hear back by the end of the week, we'll assume everything looks good on your end and go ahead with closing this ticket—of course, feel free to reach back out anytime if anything comes up.
+​Thanks,
+Keerthi
