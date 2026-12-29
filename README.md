@@ -17,10 +17,7 @@ node migrate-sample.js
 `.env` and `node_modules` are not committed. Successful rows are skipped on later runs; see `migration-results.csv` on your machine.
 
 
-  ​Hi Kelly,
-  
-​Following up on our previous update regarding the Counselor Name 1 ID and Counselor Name 2 ID fields created in Sandbox (Test Ticket #73461).
-  
-​Please let us know whenever you get a chance to validate the changes. If we don't hear back by the end of the week, we'll assume everything looks good on your end and go ahead with closing this ticket—of course, feel free to reach back out anytime if anything comes up.
-​Thanks,
-Keerthi
+  ​Moving to Next Year
+Moving this ticket to next year as it is currently waiting for user approval (waiting for Kelly Brandt to validate the "Counselor Name 1 ID" and "Counselor Name 2 ID" fields in sandbox). 
+
+Moving this ticket to next year. The Change Request workflow build is currently in progress in Sandbox, and we still need to complete UAT in Sandbox before moving it to Production.
